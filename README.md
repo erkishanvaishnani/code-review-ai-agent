@@ -1,6 +1,6 @@
 # code-review-ai-agent
 
-**AI code review that runs automatically on every `git commit`.** Your staged changes are reviewed by a local LLM (Ollama); high-severity issues can block the commit. Clean logs, zero fuss — just install and go. ([Release notes](./CHANGELOG.md) · [GitHub Releases](https://github.com/erkishanvaishnani/code-review-agent/releases))
+**AI code review that runs automatically on every `git commit`.** Your staged changes are reviewed by a local LLM (Ollama); high-severity issues can block the commit. Clean logs, zero fuss — just install and go. ([Release notes](./CHANGELOG.md) · [GitHub Releases](https://github.com/erkishanvaishnani/code-review-ai-agent/releases))
 
 ---
 

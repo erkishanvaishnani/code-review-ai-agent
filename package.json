@@ -1,0 +1,39 @@
+{
+  "name": "code-review-ai-agent",
+  "version": "2.0.1",
+  "description": "Local AI Git pre-push code review tool",
+  "main": "dist/index.js",
+  "bin": {
+    "code-review-ai-agent": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "npx esbuild entry.js --bundle --platform=node --outfile=dist/index.js --external:child_process",
+    "postinstall": "node scripts/autoSetup.js",
+    "prepublishOnly": "npm run build",
+    "uninstall": "node scripts/autoUninstall.js",
+    "test:agent": "node bin/runner.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "scripts"
+  ],
+  "keywords": [
+    "git",
+    "pre-push",
+    "code-review",
+    "ai",
+    "ollama",
+    "hook"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/erkishanvaishnani/code-review-ai-agent.git"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.3"
+  }
+}

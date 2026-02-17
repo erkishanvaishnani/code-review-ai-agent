@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ---
 
+## [2.0.1]
+
+### Added
+
+- Added public GitHub repository link for issues and feedback: [https://github.com/erkishanvaishnani/code-review-ai-agent](https://github.com/erkishanvaishnani/code-review-ai-agent)
+
 ## [2.0.0]
 
 ### Fixed
